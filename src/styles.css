@@ -65,7 +65,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 }
 .logo-mark {
   width: 32px; height: 32px;
-  background: url('/src/assets/orb.png') center/contain no-repeat;
+  background: url('./assets/orb.png') center/contain no-repeat;
   filter: drop-shadow(0 2px 6px rgba(46,168,144,0.3));
 }
 .nav-links { display: flex; gap: 40px; }
@@ -241,7 +241,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .tools-grid .tile {
   background: var(--card-grad);
   border-radius: 50%;
-  background-image: url('/src/assets/grid.jpg');
+  background-image: url('./assets/grid.jpg');
   background-size: 300% 300%;
   box-shadow: 0 8px 20px -10px rgba(46,168,144,0.3);
 }
@@ -266,7 +266,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .tool-item { display: flex; gap: 20px; }
 .tool-icon {
   width: 48px; height: 48px; flex-shrink: 0;
-  background: url('/src/assets/orb.png') center/contain no-repeat;
+  background: url('./assets/orb.png') center/contain no-repeat;
   filter: drop-shadow(0 4px 8px rgba(46,168,144,0.3));
   position: relative; z-index: 1;
 }
