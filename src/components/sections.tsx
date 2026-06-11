@@ -258,7 +258,7 @@ export function Footer() {
       <div className="footer-top">
         <div>
           <a href="#" className="logo">
-            <span className="logo-mark" />
+            <img src={orb} alt="" style={{ width: 32, height: 32 }} />
             DRONEX
           </a>
           <h2>Dronex — Own the Future of Autonomous Blockchain</h2>

@@ -1,4 +1,5 @@
 import { useState } from "react";
+import orb from "@/assets/orb.png";
 
 const links = ["About", "Features", "Tools", "Why Dronex AI", "Solutions"];
 
@@ -9,7 +10,7 @@ export function Nav() {
     <header className="nav">
       <div className="nav-inner">
         <a href="#" className="logo">
-          <span className="logo-mark" />
+          <img src={orb} alt="" className="logo-mark" style={{ width: 32, height: 32 }} />
           DRONEX
         </a>
         <nav className="nav-links">
