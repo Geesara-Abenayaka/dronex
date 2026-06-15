@@ -1,0 +1,31 @@
+/* ===== POWERING (3 cards) ===== */
+.powering-img-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+.powering-img {
+  width: 100%;
+  max-width: 1180px;
+  height: auto;
+  display: block;
+}
+
+/* ===== POWERING FUTURE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .powering-img-wrapper {
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin: 0 -18px;
+    padding: 0 18px;
+    justify-content: flex-start;
+  }
+  .powering-img-wrapper::-webkit-scrollbar {
+    display: none;
+  }
+  .powering-img {
+    width: 820px;
+    max-width: none !important;
+    flex-shrink: 0;
+  }
+}
